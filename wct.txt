@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Có Ảnh và Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+        .image-container img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .video-container {
+            margin-bottom: 20px;
+        }
+        iframe {
+            width: 100%;
+            max-width: 600px;
+            height: 315px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chào Mừng Đến Với Trang Web Của Tôi</h1>
+    </header>
+
+    <div class="image-container">
+    <h2>Ảnh Đẹp</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSybVbWULgGb7kYhACxkEj7w0YpUBgpiE5YXA&usqp=CAU" 
+         alt="Ảnh minh họa">
+</div>
+
+
+        </div>
+
+        <!-- Video -->
+        <div class="video-container">
+            <h2>Video Hay</h2>
+            <iframe src="https://www.youtube.com/embed/FAyKDaXEAgc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+</body>
+</html>
